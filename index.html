@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsha's Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #6a11cb; /* Deeper purple */
+            --secondary-color: #2575fc; /* Bright blue */
+            --text-color: #e0e0e0;
+            --bg-dark: #1a1a2e;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: var(--text-color);
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 90%;
+            margin: 40px auto;
+            background-color: var(--bg-dark);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        header, section {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 25px;
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+        }
+
+        h1, h2, h3 {
+            color: #ffffff;
+            margin-top: 0;
+            padding-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 2em;
+            border-bottom: 2px solid var(--secondary-color);
+            display: inline-block;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            color: var(--text-color);
+            margin-bottom: 20px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            transition: transform 0.2s ease-in-out, background-color 0.2s;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-3px);
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .project-item {
+            margin-bottom: 15px;
+        }
+
+        .project-item h3 {
+            margin-bottom: 5px;
+            font-size: 1.3em;
+            color: var(--secondary-color);
+            border-bottom: none;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            transition: color 0.2s ease-in-out;
+        }
+
+        .contact-info a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                margin: 20px auto;
+                padding: 20px;
+            }
+            h1 {
+                font-size: 2.2em;
+            }
+            h2 {
+                font-size: 1.7em;
+            }
+            .skills-grid {
+                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Harsha</h1>
+            <p class="tagline">Full-Stack Developer | Cloud Enthusiast (AWS) | Innovator</p>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                As a passionate Full-Stack Developer, I thrive on building robust and scalable applications. My expertise spans across modern front-end frameworks, powerful back-end technologies, and cloud infrastructure, with a strong focus on <strong>AWS</strong>. I am committed to delivering high-quality, performant, and user-friendly solutions that drive business value.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">React.js</div>
+                <div class="skill-item">Node.js</div>
+                <div class="skill-item">Python</div>
+                <div class="skill-item">Django</div>
+                <div class="skill-item">SQL / NoSQL</div>
+                <div class="skill-item">AWS</div>
+                <div class="skill-item">Docker</div>
+                <div class="skill-item">Git</div>
+                <div class="skill-item">HTML5 / CSS3</div>
+                <div class="skill-item">REST APIs</div>
+                <div class="skill-item">DevOps</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <h3>Project Alpha - Scalable Web App (AWS powered)</h3>
+                <p>Developed a full-stack web application leveraging AWS services like EC2, S3, RDS, and Lambda for a highly scalable and cost-effective solution.</p>
+                <p><em>Technologies: React, Node.js, PostgreSQL, AWS EC2, S3, RDS, Lambda</em></p>
+            </div>
+            <div class="project-item">
+                <h3>Project Beta - E-commerce Platform</h3>
+                <p>Designed and implemented a responsive e-commerce platform with secure payment integration and user authentication.</p>
+                <p><em>Technologies: Python, Django, MongoDB, Stripe API</em></p>
+            </div>
+            <div class="project-item">
+                <h3>Project Gamma - Real-time Dashboard</h3>
+                <p>Created a real-time data visualization dashboard for monitoring system performance and user analytics.</p>
+                <p><em>Technologies: Vue.js, Express.js, WebSockets, Redis</em></p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:sunrisesharsha467@gmail.com">sunrisesharsha467@gmail.com</a></p>
+                <p>Phone: <a href="tel:7995756048">7995756048</a></p>
+                <p>Connect with me for innovative solutions!</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
